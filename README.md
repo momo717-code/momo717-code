@@ -60,5 +60,5 @@ I work across the full ML workflow — feature engineering, model training and t
 <sub>⭐ More projects on the way — I'm actively adding completed work. Follow along.</sub>
 
 - 🔭 I’m currently working on MSc Final Project
--
+
 
